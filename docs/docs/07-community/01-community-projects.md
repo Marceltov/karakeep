@@ -152,3 +152,11 @@ _By [@lmgarret](https://github.com/lmgarret)._
 An offline-first Karakeep client for Android, Linux and macOS, built with Compose Multiplatform. Browse, search and filter your bookmarks, and read saved articles in a native reader with highlights, with or without a connection: edits are queued and synced when you're back online. It also has an E-ink mode for electronic-paper readers, with support for hardware page-turn buttons.
 
 Get it [here](https://github.com/lmgarret/karakept-kmp).
+
+### karakeep-trilium-sync
+
+_By [@Marceltov](https://github.com/Marceltov)_
+
+Copies bookmarks you tag in Karakeep into [Trilium Notes](https://triliumnotes.org), one note per bookmark with the article text Karakeep saved, its highlights, Karakeep's AI summary and a link back. A small Docker container: it registers a Karakeep webhook, so a note appears seconds after a bookmark is crawled, and checks periodically for anything missed.
+
+Get it [here](https://github.com/Marceltov/karakeep-trilium-sync).
